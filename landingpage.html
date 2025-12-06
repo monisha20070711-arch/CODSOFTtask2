@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TravelGo - Explore The World</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+        background:#f8f5ff;
+        color:#222;
+    }
+
+    /* NEW THEME COLOR */
+    :root{
+        --theme:#7b2cbf;      /* Purple */
+        --theme-dark:#5a189a;
+    }
+
+    /* NAVBAR */
+    nav{
+        width:100%;
+        padding:20px 50px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background:white;
+        position:sticky;
+        top:0;
+        box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        z-index:100;
+    }
+
+    nav .logo{
+        font-size:28px;
+        font-weight:700;
+        color:var(--theme);
+    }
+
+    nav ul{
+        display:flex;
+        gap:30px;
+    }
+
+    nav ul li{
+        list-style:none;
+    }
+
+    nav ul li a{
+        text-decoration:none;
+        color:#222;
+        font-size:16px;
+        transition:0.3s;
+    }
+
+    nav ul li a:hover{
+        color:var(--theme);
+    }
+
+    .book-btn{
+        padding:10px 20px;
+        background:var(--theme);
+        color:white;
+        border-radius:25px;
+        text-decoration:none;
+        transition:0.3s;
+    }
+
+    .book-btn:hover{
+        background:var(--theme-dark);
+    }
+
+    /* HERO SECTION (NEW BACKGROUND IMAGE) */
+    .hero{
+        height:90vh;
+        background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80');
+        background-size:cover;
+        background-position:center;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        color:white;
+        padding:20px;
+    }
+
+    .hero h1{
+        font-size:48px;
+        text-shadow:0 2px 6px rgba(0,0,0,0.4);
+    }
+
+    .hero p{
+        font-size:20px;
+        margin:15px 0;
+    }
+
+    .hero button{
+        padding:12px 30px;
+        border:none;
+        border-radius:30px;
+        background:var(--theme);
+        color:white;
+        font-size:18px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .hero button:hover{
+        background:var(--theme-dark);
+    }
+
+    /* SECTIONS */
+    .section{
+        padding:60px 50px;
+        text-align:center;
+    }
+
+    .section h2{
+        font-size:36px;
+        margin-bottom:20px;
+        color:var(--theme);
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+        gap:25px;
+        margin-top:30px;
+    }
+
+    .card{
+        background:white;
+        border-radius:15px;
+        overflow:hidden;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-5px);
+    }
+
+    .card img{
+        width:100%;
+        height:180px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:15px;
+        text-align:left;
+    }
+
+    .card-content h3{
+        color:var(--theme);
+        margin-bottom:8px;
+    }
+
+    /* PACKAGES */
+    .pkg{
+        background:white;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    .pkg h3{
+        color:var(--theme);
+    }
+
+    .pkg button{
+        margin-top:10px;
+        padding:10px 20px;
+        background:var(--theme);
+        border:none;
+        color:white;
+        border-radius:20px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .pkg button:hover{
+        background:var(--theme-dark);
+    }
+
+    /* FOOTER */
+    footer{
+        background:var(--theme);
+        color:white;
+        padding:20px;
+        text-align:center;
+        margin-top:40px;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">TravelGo</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#dest">Destinations</a></li>
+        <li><a href="#package">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="book-btn" href="#">Book Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Discover Beautiful Places Around The World</h1>
+        <p>Book your next adventure with us and explore life beyond boundaries.</p>
+        <button>Explore Now</button>
+    </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section" id="dest">
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1400&q=80">
+            <div class="card-content">
+                <h3>Paris</h3>
+                <p>The city of love with beautiful monuments and lights.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1400&q=80">
+            <div class="card-content">
+                <h3>Maldives</h3>
+                <p>Crystal clear water and peaceful beach resorts.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=80">
+            <div class="card-content">
+                <h3>Bali</h3>
+                <p>Adventure, beaches and beautiful temples.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section" id="package">
+    <h2>Travel Packages</h2>
+
+    <div class="cards">
+        <div class="pkg">
+            <h3>Beach Escape</h3>
+            <p>₹15,999 • 3 Nights / 4 Days</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="pkg">
+            <h3>Adventure Trip</h3>
+            <p>₹18,499 • 4 Nights / 5 Days</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="pkg">
+            <h3>Cultural Tour</h3>
+            <p>₹12,999 • 2 Nights / 3 Days</p>
+            <button>Book Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <p>© 2025 TravelGo. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
